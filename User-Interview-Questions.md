@@ -8,6 +8,8 @@ How do you onboard to an existing lecture? What would make it easier to onboard 
 
 What is your pre-lecture process?  What do you like about it? not like?
 
+What is your post-lecture process?  What do you like about it? not like?
+
 How do you keep everyone on track during a lecture?
 
 How do you monitor participation in a lecture?
