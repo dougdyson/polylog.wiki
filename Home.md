@@ -4,4 +4,4 @@ Check out our [solution concepts](https://github.com/HatHeadNinja/polylog/wiki/S
 
 Some [competitors](https://github.com/HatHeadNinja/polylog/wiki/Competitive-Research) in the space.
 
-Here are some [draft interview questions](https://github.com/HatHeadNinja/polylog/wiki/User-Interview-Questions).
+Here is a brain dump of [draft interview questions](https://github.com/HatHeadNinja/polylog/wiki/User-Interview-Questions).
