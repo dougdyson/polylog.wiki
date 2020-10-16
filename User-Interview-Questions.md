@@ -1,6 +1,6 @@
-Scale of 1-to-10, what is your current satisfaction with video lectures?  (1 = poor; 5 = love it)
+Scale of 1-to-10, what is your current satisfaction with video lectures?  (1 = poor; 10 = love it)
 
-Scale of 1-to-10, how engaged do you feel students are during your video lecture? (1 = disinterested; 5 = highly engaged)
+Scale of 1-to-10, how engaged do you feel students are during your video lecture? (1 = disinterested; 10 = highly engaged)
 
 What do you do when creating a new lecture?  What is challenging about it?
 
