@@ -11,3 +11,5 @@ Automatically create breakout groups. Parameters could include things such as av
 
 ## Lecture Playback
 For recorded lecture, using the activity feed timeline as bookmarks in the video presentation. For example, a student could click on a topic card and the video would start playing from that point in the lecture. Students could also re/take quizzes and polls.
+
+Lecture playback could also be used for on-boarding lecturers and students on how to use the application.
