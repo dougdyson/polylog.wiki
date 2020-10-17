@@ -1,0 +1,11 @@
+# Ideas
+Ideas for future features, both practical and aspirational.
+
+## Game Arcade
+Increase social connectedness and fun by including a game arcade, where students can play games together while waiting for lecture. Games would automatically stop when lecture is about to start. Pre and post-lecture are a great place for this, since the entire cohort is all together.
+
+## Breakouts
+Automatically create breakout groups. Parameters could include things such as averaging students' past activity profiles, so that strong students are placed with students who are perhaps struggling.
+
+## Lecture Playback
+For recorded lecture, using the activity feed timeline as bookmarks in the video presentation. For example, a student could click on a topic card and the video would start playing from that point in the lecture. Students could also re/take quizzes and polls.
