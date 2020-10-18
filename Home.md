@@ -6,4 +6,4 @@ Some [competitors](https://github.com/HatHeadNinja/polylog/wiki/Competitive-Rese
 
 Here is a brain dump of [draft interview questions](https://github.com/HatHeadNinja/polylog/wiki/User-Interview-Questions).
 
-We have [ideas](https://github.com/HatHeadNinja/polylog/wiki/New-Feature-Ideas).
+Some [ideas](https://github.com/HatHeadNinja/polylog/wiki/New-Feature-Ideas).
