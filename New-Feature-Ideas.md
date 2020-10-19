@@ -14,6 +14,8 @@ For recorded lecture, using the activity feed timeline as bookmarks in the video
 
 Lecture playback could also be used for on-boarding lecturers and students on how to use the application.
 
-
 ## Breakouts
 Automatically create breakout groups. Parameters could include things such as averaging students' past activity profiles, so that strong students are placed with students who are perhaps struggling.
+
+## White Label
+Learning institutions and training companies can brand an instance of the app.  For example, upload a logo, change CSS colours, and have their own user terms and agreements.  In this way, they can configure the app to look like it is their site.
