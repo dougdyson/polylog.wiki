@@ -1,6 +1,9 @@
 # Ideas
 Ideas for future features, both practical and aspirational.
 
+## Chat
+Need an open chat. Some ideas to help socialize the chat is to have random humorous announcements when someone joins, or have a question or poll response required to enter.
+
 ## Game Arcade
 Increase social connectedness and fun by including a game arcade, where students can play games together while waiting for lecture. Games would automatically stop when lecture is about to start. Could even mark the end of game time with a leaderboard card in the activity feed (in order to refocus people's attention.) Pre- and post-lecture are a great place for this, since the entire cohort is all together.
 
