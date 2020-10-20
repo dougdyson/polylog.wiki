@@ -28,4 +28,28 @@
 * Recommended node as a backend
 * Check out Scrimba (competitive research)
 
+# Travis, Oct 20/20
+* Zoom has good video quality
+* Zoom has an API
+* Unable to recreate the real life dynamic of reading the room
+* Rotate student video thumbnails (if not using a full screen attendee gallery)
+* Make student video thumbnail more prominent when they ask a question or comment
+* Lectures are created from 5-6 topics and then broken down into discussion points
+* Hard to pinpoint actionable lecture feedback
+* Good to be able to use/incorporate Open Broadcaster Software (OBS) for screen overlays, highlighting, etc.
+* Doesn't use slides, too disorienting
+* There is a VS code extension for incorporating slides
+* Post lecture, highlight tangents and key points which surfaced in the session or the class seemed to struggle with, potentially add snippets
+* Creating a new lecture takes hours, 5-6 topics
+* Timestamp user interactions in polylog
+* Hot keys for common tasks, minimize dragging and mouse use
+* Import of lecture notes (i.e. headers in MD become topic cards)
+* Validated the topic card concept
+* Validated including multi-player games, past cohorts loved Powerline
+* Recommended node as a backend
+* Track revisions of lectures
+* Add notification sound effects to draw users attention for important things
+* Codecast is an online code sharing/teaching platform
+* Ability to export to YouTube. Default is unlisted but some lectures could be made public
+
 
