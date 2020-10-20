@@ -4,7 +4,7 @@
 * Prefers OS specific apps, as web browsers are not optimized for real time screen sharing
 * Electron is a possibility for creating an OS specific app. However, electron is just a wrapper over a web app and so the same latency and quality issues persist
 * Breakouts are a pain to setup
-* Zoom provides speaker stats
+* Jitsi provides speaker stats
 * Output to YouTube, potential to include timeline annotation
 * Validated the activity feed UX, sees potential for organizing lecture content
 * Validated the topic card concept
