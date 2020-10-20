@@ -14,7 +14,7 @@
 * Suggested we include our project approach/strategy as a highlight for employer demo
 
 # Hafiz, Oct 20/20
-# A lecture plan has learning goals, topics and stories to illustrate the topic and reinforce the learning goal
+* A lecture plan has learning goals, topics and stories to illustrate the topic and reinforce the learning goal
 * Connection bandwidth can be an issue
 * Unable to recreate the real life dynamic of reading the room and spot students who might be struggling
 * Breakouts where breakout group results are shared with rest of cohort
