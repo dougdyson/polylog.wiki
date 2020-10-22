@@ -7,3 +7,5 @@ Some [competitors](https://github.com/HatHeadNinja/polylog/wiki/Competitive-Rese
 Here's some [interview questions](https://github.com/HatHeadNinja/polylog/wiki/User-Interview-Questions) and [responses from real lecturers](https://github.com/HatHeadNinja/polylog/wiki/User-Interviews).
 
 Some [ideas](https://github.com/HatHeadNinja/polylog/wiki/New-Feature-Ideas).
+
+Look, [user stories](https://github.com/HatHeadNinja/polylog/wiki/User-Stories)!
