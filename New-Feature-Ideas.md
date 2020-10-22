@@ -10,7 +10,7 @@ Increase social connectedness and fun by including a game arcade, where students
 Could also potentially have some coding type games and challenges (although I'd prefer old school arcade games, just for fun!) Could also rotate games, to keep things fresh. Here's a site with multi-player games to embed (haven't tried it yet): [MiniClip multiplayer games](https://www.miniclip.com/webmasters/genre-2/multiplayer/en/)
 
 ## Full Screen Content
-Some topic cards have content assoicated with them which is displayed in place of the video stream. This can include custom webpages, full screen polls & quizzes, interactive maps, etc. 
+Some topic cards have content associated with them which is displayed in place of the video stream. This can include custom webpages, full screen polls & quizzes, interactive maps, etc. 
 
 ## Lecture Playback
 For recorded lecture, using the activity feed timeline as bookmarks in the video presentation. For example, a student could click on a topic card and the video would start playing from that point in the lecture. Students could also re/take quizzes and polls.
