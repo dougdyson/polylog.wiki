@@ -4,6 +4,6 @@ Check out some [solution concepts](https://github.com/HatHeadNinja/polylog/wiki/
 
 Some [competitors](https://github.com/HatHeadNinja/polylog/wiki/Competitive-Research) in the space.
 
-Here's some [interview questions](https://github.com/HatHeadNinja/polylog/wiki/User-Interview-Questions) and [responses from real lecturers](https://github.com/HatHeadNinja/polylog/wiki/User-Interview-Notes).
+Here's some [interview questions](https://github.com/HatHeadNinja/polylog/wiki/User-Interview-Questions) and [responses from real lecturers](https://github.com/HatHeadNinja/polylog/wiki/User-Interviews).
 
 Some [ideas](https://github.com/HatHeadNinja/polylog/wiki/New-Feature-Ideas).
