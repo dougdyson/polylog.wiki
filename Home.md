@@ -9,3 +9,5 @@ Here's some [interview questions](https://github.com/HatHeadNinja/polylog/wiki/U
 Some [ideas](https://github.com/HatHeadNinja/polylog/wiki/New-Feature-Ideas).
 
 Look, [user stories](https://github.com/HatHeadNinja/polylog/wiki/User-Stories)!
+
+Here's an [ERD](https://dbdiagram.io/embed/5f9321fb3a78976d7b78eeb1).
