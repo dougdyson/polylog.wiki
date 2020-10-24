@@ -12,7 +12,7 @@ Could also potentially have some coding type games and challenges (although I'd 
 MVP would be to embed an external website.
 
 ## Lecture Labels
-Optionally associate labels to lectures, so that users can classify and sort for lectures by label.
+Optionally associate labels to lectures, so that users can classify and search for lectures by label.
 
 ## Lecture Playback
 For recorded lecture, using the activity feed timeline as bookmarks in the video presentation. For example, a student could click on a topic card and the video would start playing from that point in the lecture. Students could also re/take quizzes and polls.
